@@ -1,0 +1,71 @@
+{
+  "best_model": "logistic_regression",
+  "cutoff": {
+    "cutoff": 0.5,
+    "recall": 0.7586206896551724,
+    "precision": 0.5641025641025641,
+    "f2": 0.7096774193548387,
+    "mode": "recall_target",
+    "target_recall": 0.75
+  },
+  "n_train": 840,
+  "n_val": 180,
+  "n_test": 180,
+  "class_counts_test": {
+    "Medium": 80,
+    "Low": 71,
+    "High": 29
+  },
+  "test_default": {
+    "accuracy": 0.6277777777777778,
+    "macro_f1": 0.6201174164929514,
+    "high_recall": 0.7586206896551724,
+    "high_precision": 0.4489795918367347
+  },
+  "test_tuned": {
+    "accuracy": 0.65,
+    "macro_f1": 0.6446439800464397,
+    "high_recall": 0.7586206896551724,
+    "high_precision": 0.5
+  },
+  "per_class_tuned": {
+    "Low": {
+      "precision": 0.7727272727272727,
+      "recall": 0.7183098591549296,
+      "f1": 0.7445255474452555,
+      "support": 71
+    },
+    "Medium": {
+      "precision": 0.6285714285714286,
+      "recall": 0.55,
+      "f1": 0.5866666666666667,
+      "support": 80
+    },
+    "High": {
+      "precision": 0.5,
+      "recall": 0.7586206896551724,
+      "f1": 0.6027397260273972,
+      "support": 29
+    }
+  },
+  "per_class_default": {
+    "Low": {
+      "precision": 0.7727272727272727,
+      "recall": 0.7183098591549296,
+      "f1": 0.7445255474452555,
+      "support": 71
+    },
+    "Medium": {
+      "precision": 0.6153846153846154,
+      "recall": 0.5,
+      "f1": 0.5517241379310345,
+      "support": 80
+    },
+    "High": {
+      "precision": 0.4489795918367347,
+      "recall": 0.7586206896551724,
+      "f1": 0.5641025641025641,
+      "support": 29
+    }
+  }
+}
